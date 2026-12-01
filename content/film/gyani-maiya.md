@@ -104,6 +104,8 @@ this film.
 
 Gyani Maiya was awarded Best Screenplay at the International Film & Entertainment Festival Australia (IFEFA) 2022, and was selected for the 6th International Folklore Film Festival 2023, Thrissur (India), Khamrubu International Short Film Festival 2023, Kamrup (India), Nepal America International Film Festival 2023, International Conference on Language Documentation & Conservation at University of Hawaiʻi (US), Lanham (US), Balkan Can Kino, Athens (Greece), Bozok Film Festivali, Yozgat (Turkey), Festival RNAB, Sao Paulo, and Lift-Off Filmmaker Sessions, Buckinghamshire (UK).
 
+Gyani Maiya Sen-Kusunda's recordings from the film's production are in the [OpenSpeaks Archives](https://archives.theofdn.org/kgg/), with subtitles.
+
 ## Reviews and publications
 
 - [Asia Matters For America](https://asiamattersforamerica.org/articles/speaker-of-endangered-kusunda-language-heard-in-washington-dc), East-West Center \[by Ramil Mercado\]

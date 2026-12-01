@@ -89,6 +89,8 @@ stills:
 
 Mining has destroyed the indigenous Ho land while bringing grave disrespect to the Ho deities. The locals in an eastern Indian village struggle to put aside their heartache. Mainstream society would mock them when speaking their own language. As the annual winter harvest festival—*Mage Porob*—approaches, the community navigates their pain and loss while preparing for the celebration. But how does a mother forget the pain of mother nature and prepare the fresh Rasi drink to mark the festival? How will the paralysed former maestro orchestrate for the nervous musicians? Will the joy of Mage Porob be enough to heal the wounds of the past?
 
+*Ruum Sakam*, a set of Ho recordings from footage shot during the making of *Mage Porob*, is in the [OpenSpeaks Archives](https://archives.theofdn.org/hoc/).
+
 ## Reviews and publications
 
 - [*Edex Live*](https://www.edexlive.com/happening/2018/aug/25/o-foundation-and-national-geographic-set-out-to-document-endangered-languages-before-they-are-lost-f-3728.html), *The New Indian Express* \[by Seema Rajpal\]

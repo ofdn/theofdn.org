@@ -18,7 +18,7 @@ We have made [10 documentary films](/film/) since 2018. Elder Gyani Maiya Sen Ku
 
 [OpenSpeaks](/openspeaks/), a community collective to document and archive languages. It builds capacity, co-documents audio-visual media, and makes free and open-source software, frameworks and workflows with speakers of endangered, Indigenous and other local languages. Between 2017 and 2026, it has documented over 20 South Asian languages.
 
-Recordings are archived at the [OpenSpeaks Archives](https://meta.wikimedia.org/wiki/OpenSpeaks/Archives), the [Endangered Languages Archive](https://www.elararchive.org/dk0848), the Language Archive Cologne ([bundle 1](https://hdl.handle.net/11341/0000-0000-0000-439E), [bundle 2](https://hdl.handle.net/11341/0000-0000-0000-A231)) and the [Library of Congress](https://www.loc.gov/item/2024307217/).
+Recordings are archived at the [OpenSpeaks Archives](https://archives.theofdn.org/), the [Endangered Languages Archive](https://www.elararchive.org/dk0848), the Language Archive Cologne ([bundle 1](https://hdl.handle.net/11341/0000-0000-0000-439E), [bundle 2](https://hdl.handle.net/11341/0000-0000-0000-A231)) and the [Library of Congress](https://www.loc.gov/item/2024307217/).
 
 ## Archiving the Present
 

@@ -21,6 +21,8 @@ original_url: "https://theofdn.org/marginalizedaadhaar/"
 
 Aadhaar, India’s digital identity program, has been marketed by its makers as the most reliable identification for public benefits. But human rights advocates feel the other way. And they all the reasons to do so. Several facts suggest systemic exclusions for many of India’s marginalised peoples and the aggressive push for including every person’s private data on a database to finally use the same data for mass surveillance. Aadhaar has been oversimplified as a 12-digit unique number that can be used to authenticate at a point of service — government or private. However, it is tied to a person’s biometric data like fingerprint and iris scan, and a range of personal data. The complex role that Aadhaar plays in the lives of some of the most marginalised communities is what Yoti Digital Identity Fellow [Subhashish Panigrahi](https://web.archive.org/web/20210128051451/https://www.yoti.com/author/subhashishyotifellows-com/) aims to study through the project MarginalizedAadhaar.
 
+Recordings from the project are in the OpenSpeaks Archives in [Bangani](https://archives.theofdn.org/him/), [Garhwali](https://archives.theofdn.org/gbm/), [Gujari](https://archives.theofdn.org/gju/), [Jaunsari](https://archives.theofdn.org/jns/), [Juray](https://archives.theofdn.org/juy/), [Kumaoni](https://archives.theofdn.org/kfy/), [Lambadi](https://archives.theofdn.org/lmn/), [Rongpo](https://archives.theofdn.org/rnp/) and [Sora](https://archives.theofdn.org/srb/).
+
 ## Podcasts
 
 [***Episode 1: The Aadhaar Of All Exclusions***](https://anchor.fm/marginalizedaadhaar)

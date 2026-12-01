@@ -59,6 +59,8 @@ Uday Raj Aaley, a researcher who was instrumental in compiling a dictionary titl
 
 ## Audio-visual materials
 
+Recordings of Gyani Maiya Sen-Kusunda are in the [OpenSpeaks Archives](https://archives.theofdn.org/kgg/), with English, Nepali and Kusunda subtitles.
+
 [[embed:0]]
 
 2019 documentary film “[Gyani Maiya](/film/gyani-maiya/)” by Subhashish Panigrahi of O Foundation features a detailed conversation with Sen-Kusunda. ([Panigrahi](#panigrahi))

@@ -94,6 +94,8 @@ A 95-year-old grandma in a tiny eastern Indian town battles dementia, endangerin
 
 Nani Ma was selected for the Mozilla Festival 2023 (International Premiere), Lift-Off Filmmaker Sessions (UK), and was premiered at Bakul Foundation, Bhubaneswar (India).
 
+Musamoni Panigrahi's songs and stories, and the interview with Damayanti Beshra, are in the OpenSpeaks Archives under [Odia](https://archives.theofdn.org/ory/). Damayanti Beshra's introduction in Santali is under [Santali](https://archives.theofdn.org/sat/).
+
 ## Reviews and publications
 
 - [*Film Carnage*](https://filmcarnage.com/2023/03/28/review-nani-ma/) (by Rebecca Cherry)

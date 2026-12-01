@@ -51,6 +51,8 @@ info:
   glottolog: sant1410
 links_title: Santali elsewhere
 links:
+  - label: OpenSpeaks Archives
+    url: https://archives.theofdn.org/sat/
   - label: Wikipedia
     url: https://en.wikipedia.org/wiki/Santali_language
   - label: Wikidata

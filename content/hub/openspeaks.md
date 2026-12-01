@@ -18,7 +18,8 @@ OpenSpeaks began in 2017 as a multimedia toolkit for language digital activists,
 
 ## Where to find OpenSpeaks
 
-- [OpenSpeaks Archives](https://meta.wikimedia.org/wiki/OpenSpeaks/Archives) on Meta-Wiki: languages, fellows, plans and reports.
+- [OpenSpeaks Archives](https://archives.theofdn.org/): recordings in each language, with metadata, subtitles and citations.
+- [OpenSpeaks Archives on Meta-Wiki](https://meta.wikimedia.org/wiki/OpenSpeaks/Archives): fellows, plans and reports.
 - [Recordings](https://commons.wikimedia.org/wiki/Category:OpenSpeaks_Archives) on Wikimedia Commons.
 - Tools on Wikimedia Toolforge, with source code on [Wikimedia GitLab](https://gitlab.wikimedia.org/toolforge-repos).
 - [Archiving the Present](https://archivingthepresent.cc), the network, manual and course that grew out of our 2026 workshops.
@@ -27,7 +28,7 @@ OpenSpeaks began in 2017 as a multimedia toolkit for language digital activists,
 
 <img class="logo-light" src="/assets/logos/openspeaks-archives-black.svg" alt="OpenSpeaks Archives" width="320" height="56"><img class="logo-dark" src="/assets/logos/openspeaks-archives-white.svg" alt="OpenSpeaks Archives" width="320" height="56">
 
-OpenSpeaks Archives is our public archive of community-led recordings in low-resourced languages. It started as a pilot in July 2024, when five community archivists documented their languages. From July 2025 to June 2026, seven OpenSpeaks Fellows documented 13 languages, uploaded 143 files and improved 350 pages across about 70 Wikimedia projects. Those pages were read 599,429 times in that year. Altogether, OpenSpeaks Archives has improved more than 1,000 Wikipedia and Wikimedia pages in over 127 languages.
+[OpenSpeaks Archives](https://archives.theofdn.org/) is our public archive of community-led recordings in low-resourced languages. It started as a pilot in July 2024, when five community archivists documented their languages. From July 2025 to June 2026, seven OpenSpeaks Fellows documented 13 languages, uploaded 143 files and improved 350 pages across about 70 Wikimedia projects. Those pages were read 599,429 times in that year. Altogether, OpenSpeaks Archives has improved more than 1,000 Wikipedia and Wikimedia pages in over 127 languages.
 
 Recordings are kept with a citation at the [Endangered Languages Archive](https://www.elararchive.org/dk0848), the Language Archive Cologne ([Kusunda](https://hdl.handle.net/11341/0000-0000-0000-439E), [Sora](https://hdl.handle.net/11341/0000-0000-0000-A231)) and the [Library of Congress](https://www.loc.gov/item/2024307217/), which holds over 71,000 of our audio files. Our plan for July 2026 to June 2027 adds communities in Bangladesh and Mali.
 

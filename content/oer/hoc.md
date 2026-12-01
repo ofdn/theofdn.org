@@ -52,6 +52,8 @@ info:
   vitality: Vulnerable
 links_title: Ho elsewhere
 links:
+  - label: OpenSpeaks Archives
+    url: https://archives.theofdn.org/hoc/
   - label: Wikipedia
     url: https://en.wikipedia.org/wiki/Ho_language
   - label: Wikidata

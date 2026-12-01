@@ -48,6 +48,8 @@ original_url: "https://theofdn.org/openspeaks/karbi/"
 
 # Audio notes
 
+The recordings are also in the [OpenSpeaks Archives](https://archives.theofdn.org/mjw/), with their metadata and a citation.
+
 ## Full audio
 
 [[embed:0]]

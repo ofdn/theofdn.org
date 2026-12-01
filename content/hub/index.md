@@ -40,7 +40,7 @@ bands:
     trailer: /film/mage-porob/
     links:
       - "[Explore OpenSpeaks](/openspeaks/)"
-      - "[OpenSpeaks Archives](https://meta.wikimedia.org/wiki/OpenSpeaks/Archives)"
+      - "[OpenSpeaks Archives](https://archives.theofdn.org/)"
   - id: archiving-the-present
     kicker: Community network
     name: Archiving the Present
