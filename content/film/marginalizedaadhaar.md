@@ -23,6 +23,14 @@ Aadhaar, India’s digital identity program, has been marketed by its makers as 
 
 Recordings from the project are in the OpenSpeaks Archives in [Bangani](https://archives.theofdn.org/him/), [Garhwali](https://archives.theofdn.org/gbm/), [Gujari](https://archives.theofdn.org/gju/), [Jaunsari](https://archives.theofdn.org/jns/), [Juray](https://archives.theofdn.org/juy/), [Kumaoni](https://archives.theofdn.org/kfy/), [Lambadi](https://archives.theofdn.org/lmn/), [Rongpo](https://archives.theofdn.org/rnp/) and [Sora](https://archives.theofdn.org/srb/).
 
+## Screenings
+
+- 2021: [re:publica 2021](https://web.archive.org/web/20260121203548/https://re-publica.tv/en/sideevent/marginalizedaadhaar-documentary-film-screening), Berlin (Germany), premiere
+
+## Reviews and publications
+
+- [ID16.9 Legal Identity Podcast](https://id169.com/india-exclusion-by-design-ep-5), Biometric Update, “India: Exclusion by Design (Ep. 5)” (by Frank Hersey, 2022)
+
 ## Podcasts
 
 [***Episode 1: The Aadhaar Of All Exclusions***](https://anchor.fm/marginalizedaadhaar)

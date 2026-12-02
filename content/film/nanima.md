@@ -99,7 +99,7 @@ Musamoni Panigrahi's songs and stories, and the interview with Damayanti Beshra,
 ## Reviews and publications
 
 - [*Film Carnage*](https://filmcarnage.com/2023/03/28/review-nani-ma/) (by Rebecca Cherry)
-- *Film Threat* (by Benjamin Franz)
+- [*Film Threat*](https://filmthreat.com/reviews/nani-ma/) (by Benjamin Franz)
 - [*Orissa Post*](http://odishapostepaper.com/viewmap/192691.jpg), “Nani Ma: A defence of diversity” (by Atri Prasad Rout)
 - [UK Film Reviews](https://www.ukfilmreview.co.uk/reviews/nani-ma) (by Swati Verma)
 - [ETV Bharat Odia](https://www.etvbharat.com/oriya/odisha/videos/entertainment/two-documentary-film-nani-maa-and-the-voulnter-archivists-released/or20230510201157712712834) (by Debasmita Rout)

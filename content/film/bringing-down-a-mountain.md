@@ -68,3 +68,7 @@ A rural village never wanted to be a city’s landfill or a distant blur in Reel
 While underlining that all digital barriers are social, the film exposes the plurality of tech innovations and challenges the extractivist and ableist tech.
 
 Made through the Future\|Money grant, *Bringing Down A Mountain* is a speculative film centred around financial inclusion with a push and pull between caste abolition and Unified Payment Interface, a mobile digital payment system in India. It was premiered in November 2023 at the Interledger Summit 2023 in Costa Rica.
+
+## Reviews and publications
+
+- [Blackmagic Design](https://www.blackmagicdesign.com/media/release/20240315-01), “Docufiction Film Bringing Down a Mountain Edited with DaVinci Resolve Studio” (2024)

@@ -113,6 +113,7 @@ Gyani Maiya Sen-Kusunda's recordings from the film's production are in the [Open
 - [*Edex Live*](https://www.edexlive.com/happening/2018/aug/25/o-foundation-and-national-geographic-set-out-to-document-endangered-languages-before-they-are-lost-f-3728.html), *The New Indian Express* \[by Seema Rajpal\]
 - [*Himal Khabar*](https://web.archive.org/web/20201231125905/https://www.himalkhabar.com/news/116158) \[in Nepali\]
 - [*Tuoitre Cuoituan*](https://cuoituan.tuoitre.vn/o-noi-nguoi-ta-khong-biet-noi-khong-20220825110641026.htm) \[in Viet by Phan Bao\]
+- [*Global Voices*](https://community.globalvoices.org/2025/11/behind-the-story-subhashish-panigrahi-was-inspired-to-create-his-own-documentary-after-writing-about-the-kusunda-language-in-nepal/), “Behind the Story: Subhashish Panigrahi Was Inspired to Create His Own Documentary after Writing about the Kusunda Language in Nepal” (2025)
 
 For screenings, reviews, interviews and other queries, contact [Subhashish Panigrahi](https://psubhashish.com/#contact).
 
