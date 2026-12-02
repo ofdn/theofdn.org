@@ -17,7 +17,7 @@ Indigenous, endangered and a range of other languages lack human, tech, funding 
 
 ## Context
 
-Surveys and many other forms of engagements have helped us learn more about the challenges of the speakers of many low-resource languages. For instance, we organised an Internet Governance Forum 2021 panel titled “**[Building the wiki-way for low-resource languages](https://www.intgovforum.org/en/content/igf-2021-town-hall-42-building-the-wiki-way-for-low-resource-languages)**” thin 2021. The panelists shared four key takeaways that are relevant for indigenous, endangered, and other low-resource languages.
+Surveys and many other forms of engagements have helped us learn more about the challenges of the speakers of many low-resource languages. For instance, we organised an Internet Governance Forum 2021 panel titled “<strong>[Building the wiki-way for low-resource languages](https://www.intgovforum.org/en/content/igf-2021-town-hall-42-building-the-wiki-way-for-low-resource-languages)</strong>” thin 2021. The panelists shared four key takeaways that are relevant for indigenous, endangered, and other low-resource languages.
 
 **First**, the internet stakeholders must work collaboratively for supporting language communities with low/limited resources for addressing issues around accessibility and with removing entry-level barriers to platforms.
 

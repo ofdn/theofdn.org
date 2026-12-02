@@ -90,9 +90,9 @@ Srujanika was founded as a volunteer-led collective by scientist couple Nikhil M
 
 ## Reviews and publications
 
-- “*[The Volunteer Odia Archivists](https://www.endangeredalphabets.com/2022/11/16/the-volunteer-odia-archivists/)*”. Endangered Alphabets. (by Tim Brookes)
-- “*[The Volunteer Archivist](http://odishapostepaper.com/m/200324/643703bba60b2)*”. Orissa Post. (by Dhanada K. Mishra, PhD)
-- “*[4th Indian Documentary Film Festival, Bhubaneshwar (IDFFB) 2023 continues to attract film-lovers in a quaint Indian city](https://www.sensesofcinema.com/2024/festival-reports/4th-indian-documentary-film-festival-bhubaneshwar-idffb-2023-continues-to-attract-film-lovers-in-a-quaint-indian-city/)*”. Senses of Cinema, Issue 108, January 2024. (by Sneha Krishnan, with input from Subrat Beura)
+- “<em>[The Volunteer Odia Archivists](https://www.endangeredalphabets.com/2022/11/16/the-volunteer-odia-archivists/)</em>”. Endangered Alphabets. (by Tim Brookes)
+- “<em>[The Volunteer Archivist](http://odishapostepaper.com/m/200324/643703bba60b2)</em>”. Orissa Post. (by Dhanada K. Mishra, PhD)
+- “<em>[4th Indian Documentary Film Festival, Bhubaneshwar (IDFFB) 2023 continues to attract film-lovers in a quaint Indian city](https://www.sensesofcinema.com/2024/festival-reports/4th-indian-documentary-film-festival-bhubaneshwar-idffb-2023-continues-to-attract-film-lovers-in-a-quaint-indian-city/)</em>”. Senses of Cinema, Issue 108, January 2024. (by Sneha Krishnan, with input from Subrat Beura)
 - [ETV Bharat Odia](https://www.etvbharat.com/oriya/odisha/videos/entertainment/two-documentary-film-nani-maa-and-the-voulnter-archivists-released/or20230510201157712712834) (by Debasmita Rout)
 
 For screenings, reviews, interviews and other queries, contact [Subhashish Panigrahi](https://psubhashish.com/#contact).

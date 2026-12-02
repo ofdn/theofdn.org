@@ -71,7 +71,7 @@ Gayatri Parameswaran and Felix Gaedtke from NowHere Media interviewed Sen-Kusund
 
 [[embed:2]]
 
-A video interview with Gyani Maiya Sen Kusunda (in Nepali): “*[८० वर्षीय आमाको आफ्नो भाषा हराउदै छ, कुसुण्डा भाषा लोप हुदै, ज्ञानीमैया कुसुण्डा ,Kusunda bhasa](https://www.youtube.com/watch?v=qs2huLVwrjE)*“. (2018).
+A video interview with Gyani Maiya Sen Kusunda (in Nepali): “<em>[८० वर्षीय आमाको आफ्नो भाषा हराउदै छ, कुसुण्डा भाषा लोप हुदै, ज्ञानीमैया कुसुण्डा ,Kusunda bhasa](https://www.youtube.com/watch?v=qs2huLVwrjE)</em>“. (2018).
 
 [[embed:3]]
 

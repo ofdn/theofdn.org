@@ -48,7 +48,7 @@ Moderator: Subhashish Panigrahi; Panelists: Anass Sedrati & Kristen Tcherneshoff
 
 ### Talk: “*Behind the scenes of the Odia Wikipedia how-to video tutorials*“
 
-Presentation by Subhashish Panigrahi (*see [more](https://wikimania.wikimedia.org/wiki/2019:Multimedia_knowledge/Behind_the_scenes_of_the_Odia_Wikipedia_how-to_video_tutorials)…*)
+Presentation by Subhashish Panigrahi (<em>see [more](https://wikimania.wikimedia.org/wiki/2019:Multimedia_knowledge/Behind_the_scenes_of_the_Odia_Wikipedia_how-to_video_tutorials)…</em>)
 
 [[embed:0]]
 

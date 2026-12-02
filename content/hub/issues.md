@@ -34,7 +34,7 @@ Wikipedia is still the sum of "some knowledge" and not "all the knowledge" yet.
 
 Participation of women, LGBTQI people, indigenous and other marginalised groups are almost negligible on the Internet in general and Wikipedia/ Wikimedia projects in particular.
 
-- “*[The Wikipedia Gender Gap Revisited: Characterizing Survey Response Bias with Propensity Score Estimation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0065782)*“. Aaron Shaw (2013)
+- “<em>[The Wikipedia Gender Gap Revisited: Characterizing Survey Response Bias with Propensity Score Estimation](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0065782)</em>“. Aaron Shaw (2013)
 - “[Decolonizing the Internet – 1](https://whoseknowledge.org/wp-content/uploads/2018/10/DTI-2018-Summary-Report.pdf)” and “[*Our Stories: Our Knowledges*](https://whoseknowledge.org/wp-content/uploads/2018/11/OurstoriesOurknowledges-Part3.pdf)“. WhoseKnowledge? (2018)
 - “[*Nearly All of Wikipedia Is Written By Just 1 Percent of Its Editors*](https://www.vice.com/en_us/article/7x47bb/wikipedia-editors-elite-diversity-foundation)“. Vice. (Nov 8, 2017)
 - Have you yet tried to find the [gaps on Wikipedia](https://www.mediawiki.org/wiki/GapFinder)? [**Try now**](https://recommend.wmflabs.org/) if you haven’t!

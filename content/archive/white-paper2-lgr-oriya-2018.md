@@ -36,7 +36,7 @@ original_url: "https://theofdn.org/blogs/white-paper2-lgr-oriya-2018/"
 
 ## **Prof. Dr. Sanghamitra Mohanty**
 
-(*play recorded interview at [here](https://archive.org/details/SanghamitraMohanty)*)
+(<em>play recorded interview at [here](https://archive.org/details/SanghamitraMohanty)</em>)
 
 *Dr. Mohanty is one of the most noted researchers in the whole of Odisha for her significant contribution towards early Odia computing. From being involved with Unicode Consortium for years to her work for C-DAC, TDIL and Utkal University, Dr. Mohanty’s contribution has resulted in several standardisation processes  for Odia for computing and the Internet.*
 
@@ -100,7 +100,7 @@ Furthermore, there has to be wider discussion on such issues. We were not inform
 
 ## **Gobardhan Panda (Bonda, Gutob, Olar, Durua, Kui and Desia)**
 
-(*play recorded interview [here](https://archive.org/details/GobardhanPanda)*)
+(<em>play recorded interview [here](https://archive.org/details/GobardhanPanda)</em>)
 
 *Gobardhan Panda is an indigenous language and culture researcher. Has worked extensively in Remo sam (Bonda), Durua pata (Durua), Olar pate (Olar), Gutob, and partially in 7 other indigenous languages, and Desia (Desiya) which is a link language between Odia speakers and indigenous language speakers. According to Mr. Panda, out of the 20 distinct indigenous languages spoken in Odisha, 12 are spoken in the undivided Koraput district. He has used the Odia script in over five books which are in the aforementioned languages. His book on Kui language is published as a text book by the Odisha government.*
 
@@ -222,7 +222,7 @@ The text of the *Kisora Chandrananda Champu* might be considered as an example. 
 (phonetic transliteration:** **b**ichakhyaṇāre / **b**inā to prīti ke gati achi jagatīre)
 
 **ବ (which the previous comments claim to be U+0B35 calling it ‘dentolabial va’) :**\
-**ବି**ଚିତ୍ର ବେଶ ମଞ୍ଜୁଳାରେ, **ବା**ଳା ବିବିଧ ଚାତୁରୀଶୀଳା\
+<strong>ବି</strong>ଚିତ୍ର ବେଶ ମଞ୍ଜୁଳାରେ, <strong>ବା</strong>ଳା ବିବିଧ ଚାତୁରୀଶୀଳା\
 (phonetic transliteration: **b**ichitra besa manjuḻāre / **b**āḻā bibidha chāturīsīḻā)
 
 This is the case for all the other screenshots the above comments have used as references. Apart from this, the reference images in the above comments are highly erroneous too. For example, the text encircled in the book *Bhupati Chautisa* for ‘bilabial *ba*’ includes the stanzas for the character *bha* as well. The part encircled for ‘dentolabial *va*’ includes, quite unreasonably, the stanzas for the next three characters too. Highlighting the publishing dates of these texts is an equally strange thing to do; the texts themselves are from the 17th and 18th centuries. As an extra note, *Chautisa Madhuchakra* is an anthology, and citing an example from it without proper mention of which literary work the authors intend to refer to is baffling.

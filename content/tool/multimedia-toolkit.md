@@ -214,7 +214,7 @@ A set of licenses known as Creative Commons licenses (acronymed as “CC” lice
 
 Here are some recommended tools and other resources that you can use to identify which Creative Commons License you need to use:
 
-- [**CC Chooser**](https://chooser-beta.creativecommons.org/) (*[see legacy version](https://creativecommons.org/choose/)*): a form where you can fill the options to find an appropriate license for your work. You can simply copy the License text (or code if using in a website) and use it.
+- [**CC Chooser**](https://chooser-beta.creativecommons.org/) (<em>[see legacy version](https://creativecommons.org/choose/)</em>): a form where you can fill the options to find an appropriate license for your work. You can simply copy the License text (or code if using in a website) and use it.
 - **[Internet Archive](https://archive.org/)**: a free repository that is strongly recommended for uploading your language documentation work. It supports a wide range of file types (images, documents, audio and video) and formats apart from Creative Commons Licenses. If you want your file to be used for Wikipedia and other Wikimedia projects, you need to upload them to Wikimedia Commons. Only CC0, CC-BY and CC-BY-SA licenses are allowed there.
 
 Creative Commons Licenses are not the only kind of free/open licenses. The [GNU Free Documentation License](https://gnu.org/licenses/gfdl.html) is a popular free license that is used for many text materials like books and manuals. It generally allows a user to use the original work, make a copy, redistribute, and even modify it. However, the original document or source code MUST be included in the new work if more than 100 copies of the same are published.
