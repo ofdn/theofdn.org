@@ -34,7 +34,7 @@ The first session that was conducted by Subhashish Panigrahi focused on how Wiki
 
 Subhashish also emphasised about the importance of languages and the digital preservation of the same citing some of the works from the [OpenSpeaks](/openspeaks/) project.
 
-**Documenting** **tangible and intangible heritage\**
+**Documenting tangible and intangible heritage**
 
 [[embed:0]]
 

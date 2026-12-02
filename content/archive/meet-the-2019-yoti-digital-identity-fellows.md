@@ -49,7 +49,7 @@ Paz will explore these groups’ lived experiences, starting with the recognitio
 
 “I’m very excited to have been selected as a Yoti Digital Identity Fellow” says Paz. “When I first heard of the Programme it struck me as an incredible opportunity to spend a year focusing on a critical digital identity issue in Argentina. The Fellowship also felt like something of a personal adventure, and a wonderful opportunity to explore a topic close to my heart.”
 
-## **Subhashish Panigrahi **
+## **Subhashish Panigrahi**
 
 ![Subhashish Panigrahi](/assets/images/yoti-fellows-2019-subhashish-panigrahi.webp)
 

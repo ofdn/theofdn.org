@@ -28,7 +28,7 @@ Not many communities are well-versed in the majority languages like Arabic or En
 
 # You can help us further this collective goal too!
 
-**Please help us aggregate the media and information literacy resources in your own language and/or the languages you work with.\**
+**Please help us aggregate the media and information literacy resources in your own language and/or the languages you work with.**
 
 1.  Fill up the form below. We will contact you soon and will help publish it on our website with the blog attributed to you.
 2.  Promote about this activity on social media and in your network, and encourage other indigenous language speakers to submit more resources

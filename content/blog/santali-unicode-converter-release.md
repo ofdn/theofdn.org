@@ -41,7 +41,7 @@ I’m really excited to announce that with support from community leaders like 
 
 The code is released under an MIT licence and is available in our [GitHub](https://github.com/ofdn/santali-unicode-converter) repo.
 
-#### **How to use the converter? See the tutorial below:\**
+#### **How to use the converter? See the tutorial below:**
 
 [![https://theofdn.org/wp-content/uploads/2018/09/Santali-Unicode-Converter.gif](/assets/images/santali-unicode-converter-screenshot.webp)](/tools/sat/unicode-converter/)
 

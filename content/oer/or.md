@@ -67,7 +67,7 @@ Input tools or input methods are used for typing in any language in different pl
 
 [![Using TypeOdia input tool.](/assets/images/odia-typeodia-input-tool.webp)](https://t.umblr.com/redirect?z=https%3A%2F%2Fgithub.com%2Fmajnun1337%2FTypeOdia&t=ZmRkNzUyMDkzY2MyMDkxYzRmZjM5MGQxOTJlNWQ5NzE3Yjg1NzJhOCxWS01lckdMdQ%3D%3D&b=t%3A-bohXvayMNazzLWwXxb6Pw&p=https%3A%2F%2Fpsubhashish.com%2Fpost%2F133801884520%2Fonline-odia-resource&m=1)
 
-*Using [TypeOdia](https://github.com/majnun1337/TypeOdia), a browser-based input tool that works on Firefox. A [mirror version](https://odiatyping.shubhapallaba.in/) works on all browsers.\*
+*Using [TypeOdia](https://github.com/majnun1337/TypeOdia), a browser-based input tool that works on Firefox. A [mirror version](https://odiatyping.shubhapallaba.in/) works on all browsers.*
 
 - **Desktop:**
   - [TypeOdia tool by Odia Wikimedia community](https://t.umblr.com/redirect?z=http%3A%2F%2Fbitly.com%2Ftypeinodia&t=MDMzOTI3MGJkZDFjNDFhNTQwMTg4MjRlMzMyODJhMDk5NzY2MDg0NSxWS01lckdMdQ%3D%3D&b=t%3A-bohXvayMNazzLWwXxb6Pw&p=https%3A%2F%2Fpsubhashish.com%2Fpost%2F133801884520%2Fonline-odia-resource&m=1) (on Firefox, Operating System independent)
