@@ -44,7 +44,8 @@ NAV = [
 FOOTER_NAV = [
     ("About", [("About us", "/about/"), ("Contact", "/reach-out/"), ("Site policies", "/policies/")]),
     ("Work", [("Initiatives", "/work/"), ("Films", "/film/"), ("Podcast", "/podcast/"),
-              ("Resources", "/resources/"), ("Publications", "/publications/")]),
+              ("Resources", "/resources/"), ("Publications", "/publications/"),
+              ("Events", "/events/")]),
     ("Follow", [("YouTube", "https://www.youtube.com/channel/UCk4NuEPO6JbTm_8Ybod2eOQ"),
                 ("Instagram", "https://instagram.com/ofdnorg/"), ("Facebook", "https://facebook.com/theofdn/"),
                 ("X (Twitter)", "https://twitter.com/ofdnorg/"), ("GitHub", "https://github.com/ofdn")]),
@@ -761,12 +762,48 @@ def add_tool_cards(page, pages):
         page["tools_list"] = f"/tools/{code}/"
 
 
-def events_html(events):
-    """Events of a project page: every event page whose `projects:` names it."""
-    lis = "".join(f'<li class="card"><h3 class="card__title"><a href="{e["path"]}">{html_escape(e["title"])}</a></h3>'
-                  f'<p class="card__meta">{html_escape(e.get("when") or e["date"])}'
-                  f'{", " + html_escape(e["place"]) if e.get("place") else ""}</p></li>' for e in events)
-    return f'<h2 id="events">Events</h2><ul class="card-list" role="list">{lis}</ul>'
+def event_cards(pages, heading, hid):
+    """Cards for pages linked to or from a page (see `connect_events()`)."""
+    lis = []
+    for p in pages:
+        meta = (p.get("when") or p["date"]) + (", " + p["place"] if p.get("place") else "")
+        if p["section"] != "event":
+            meta = EYEBROW.get(p["section"]) or {"hub": "Initiative", "about": "About"}.get(p["section"], "Page")
+        lis.append(f'<li class="card"><h3 class="card__title"><a href="{p["path"]}">{html_escape(p["title"])}</a></h3>'
+                   f'<p class="card__meta">{html_escape(meta)}</p></li>')
+    return f'<h2 id="{hid}">{heading}</h2><ul class="card-list" role="list">{"".join(lis)}</ul>'
+
+
+def connect_events(pages):
+    """An event and a page are connected when either links to the other."""
+    redirects = json.loads((ROOT / "data" / "redirects.json").read_text())
+    paths = {p["path"]: p for p in pages}
+
+    def links(p):
+        found = set()
+        for h in re.findall(r'\]\((/[^)\s]*)\)|href="(/[^"]*)"', p["body_md"]):
+            u = re.split(r"[#?]", h[0] or h[1])[0]
+            u = u if u.endswith("/") else u + "/"
+            u = redirects.get(u, u)
+            target = paths.get(u)
+            if target and target is not p and target["path"] != "/":
+                found.add(target["path"])
+        return found
+
+    out = {p["path"]: links(p) for p in pages}
+    for p in pages:
+        for q in out[p["path"]]:
+            for a, z in ((p, paths[q]), (paths[q], p)):
+                if z["section"] == "event" and a["section"] != "event":
+                    a.setdefault("events", [])
+                    if z not in a["events"]:
+                        a["events"].append(z)
+                if a["section"] == "event" and z["section"] != "event":
+                    a.setdefault("related", [])
+                    if z not in a["related"]:
+                        a["related"].append(z)
+    for p in pages:
+        p.get("events", []).sort(key=lambda e: e["date"], reverse=True)
 
 
 def resources_html(page):
@@ -1234,17 +1271,14 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(with_base(html, base))
 
-    paths = {p["path"]: p for p in pages}
-    for e in by_section.get("event", []):
-        for pr in e.get("projects") or []:
-            if pr not in paths:
-                sys.exit(f"{e['file']}: projects: no page at {pr}")
-            paths[pr].setdefault("events", []).append(e)
+    connect_events(pages)
 
     for p in pages:
         body, p["split"] = split_sections(polish(markdown_to_html(p["body_md"]), p))
         if p.get("events"):
-            body += events_html(p["events"])
+            body += event_cards(p["events"], "Events", "events")
+        if p.get("related"):
+            body += event_cards(p["related"], "Related", "related")
         if p.get("tabs"):
             p["tabs_html"] = section_tabs(body, p["tabs"], p["file"])
         facts = []
@@ -1252,8 +1286,6 @@ def main():
             facts = info_rows(p["info"], p["file"])
         elif p["section"] == "film":
             body, facts = split_datasheet(body)
-        for pr in p.get("projects") or []:
-            facts.append(("Project", f'<a href="{pr}">{html_escape(paths[pr]["title"])}</a>'))
         if p.get("trailer"):
             p["trailer_html"] = embed_html(p["trailer"], p["title"] + ", trailer", p["section"])
         if p.get("transcript"):  # optional, for films and podcast episodes

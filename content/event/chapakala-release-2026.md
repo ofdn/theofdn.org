@@ -7,8 +7,6 @@ date: "2026-12-21"
 when: "21 December 2026, 6.30 pm"
 place: "Bhubaneswar"
 excerpt: "Subhransu Panda in conversation with Subhashish Panigrahi and Dr. Nasim Ali, the designers of the two Odia typefaces."
-projects:
-- /type/
 info:
   when: "Monday, 21 December 2026, 6.30 pm"
   venue: "Bakul Library, Satyanagar, Bhubaneswar"

@@ -33,6 +33,7 @@ For one page only, add `status: archive` or `status: maintenance` at the top of 
 | `archive` | Old posts kept as a record | Plain page with an "Archived" note |
 | `hub` | Main pages (home, OpenSpeaks, Initiatives) | Plain page |
 | `about` | About, contact, donate, policies | Plain page |
+| `event` | Releases, workshops, talks | Page with a details column, listed under Events |
 
 ## Fields at the top of a page
 
@@ -413,6 +414,37 @@ excerpt: "One or two sentences."
 The `path` sets the address, so a title in any script can have a plain Latin address. Use the patterns under Addresses.
 
 The build stops with a message if a `path` has other characters or two pages share one.
+
+## Add an event
+
+1. Create a file in `content/event/`, for example `content/event/odia-ocr-workshop-2027.md`.
+2. Start it with this block:
+
+```
+---
+title: "Odia OCR workshop"
+path: "/events/odia-ocr-workshop-2027/"
+section: "event"
+tier: "live"
+date: "2027-02-14"
+when: "14 February 2027, 10 am"
+place: "Bhubaneswar"
+excerpt: "One sentence."
+info:
+  when: "Sunday, 14 February 2027, 10 am"
+  venue: "Venue, area, city"
+  organiser: "First organisation, Second organisation"
+  moderator: "First1 Last1"
+  speaker: "First2 Last2, First3 Last3"
+---
+```
+
+3. In the text, link to the pages the event belongs to, such as `[Type design](/type/)`.
+4. Commit.
+
+Links connect an event to other pages, in either direction. The event can link to a page, or a page or post can link to the event. Either way, the page lists the event under Events, and the event lists the page under Related. There's nothing else to set.
+
+`date` sorts the events list. `when` and `place` show on the cards.
 
 ## Quotes
 
