@@ -56,12 +56,14 @@ LISTS = {
     "/resources/": ("Resources & tools", ["oer", "tool", "audio-archive"],
                        "Language resources and technological tools."),
     "/publications/": ("Publications", ["blog", "archive"], "Blog posts, reports and older pages kept as a record."),
+    "/events/": ("Events", ["event"], "Releases, workshops and talks by O Foundation and the people we work with."),
 }
 # Pages shown first on a list, as {"/list/": ["/page/"]}.
 LIST_PINNED = {}
 EYEBROW = {
     "film": "Documentary film", "podcast": "Podcast", "oer": "Open educational resource",
     "tool": "Language tool", "audio-archive": "Audio archive", "archive": "Archive", "blog": "Blog",
+    "event": "Event",
 }
 
 # Links in the details column of film and podcast pages. The address decides
@@ -759,6 +761,14 @@ def add_tool_cards(page, pages):
         page["tools_list"] = f"/tools/{code}/"
 
 
+def events_html(events):
+    """Events of a project page: every event page whose `projects:` names it."""
+    lis = "".join(f'<li class="card"><h3 class="card__title"><a href="{e["path"]}">{html_escape(e["title"])}</a></h3>'
+                  f'<p class="card__meta">{html_escape(e.get("when") or e["date"])}'
+                  f'{", " + html_escape(e["place"]) if e.get("place") else ""}</p></li>' for e in events)
+    return f'<h2 id="events">Events</h2><ul class="card-list" role="list">{lis}</ul>'
+
+
 def resources_html(page):
     """Grouped resource cards from `resources:` (language resource pages).
     Groups and their headings are in data/site.yml `resource_groups`;
@@ -1224,8 +1234,17 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(with_base(html, base))
 
+    paths = {p["path"]: p for p in pages}
+    for e in by_section.get("event", []):
+        for pr in e.get("projects") or []:
+            if pr not in paths:
+                sys.exit(f"{e['file']}: projects: no page at {pr}")
+            paths[pr].setdefault("events", []).append(e)
+
     for p in pages:
         body, p["split"] = split_sections(polish(markdown_to_html(p["body_md"]), p))
+        if p.get("events"):
+            body += events_html(p["events"])
         if p.get("tabs"):
             p["tabs_html"] = section_tabs(body, p["tabs"], p["file"])
         facts = []
@@ -1233,6 +1252,8 @@ def main():
             facts = info_rows(p["info"], p["file"])
         elif p["section"] == "film":
             body, facts = split_datasheet(body)
+        for pr in p.get("projects") or []:
+            facts.append(("Project", f'<a href="{pr}">{html_escape(paths[pr]["title"])}</a>'))
         if p.get("trailer"):
             p["trailer_html"] = embed_html(p["trailer"], p["title"] + ", trailer", p["section"])
         if p.get("transcript"):  # optional, for films and podcast episodes

@@ -53,6 +53,11 @@ period:               {label: Period covered}
 year:                 {label: Year of production}
 release:              {label: [Release date, Release dates]}
 status:               {label: Status}
+when:                 {label: Date and time}
+venue:                {label: Venue}
+organiser:            {label: [Organiser, Organisers], commas: true}
+moderator:            {label: Moderator, role: true}
+speaker:              {label: [Speaker, Speakers], commas: true}
 duration:             {label: Duration}
 genre:                {label: Genre}
 production_company:   {label: Production company, role: true}
