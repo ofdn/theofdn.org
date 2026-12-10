@@ -40,7 +40,7 @@ Artists and artisans from marginalised caste groups in India are rarely document
 
 ## Re-archiving Odia texts
 
-During 2024, finding and searching content of Odia books on the Odia Bibhaba and Odia Virtual Academy portal was difficult due to scanned images and locked ePUBs. Working with Servants of Knowledge, we re-archived 14,292 of these texts on the Internet Archive, where in-platform OCR makes their full text searchable. It also created about 3,500 Wikidata entries.
+During 2024, finding and searching content of Odia books on the Odia Bibhaba and Odia Virtual Academy portal was difficult due to scanned images and locked ePUBs. Working with Servants of Knowledge, we re-archived 14,292 of these texts on the Internet Archive, where in-platform OCR makes their full text searchable. It also created about 3,500 Wikidata entries. [Read more about the project](/activities/odia-bibhaba-ia/).
 
 ## Type design
 
