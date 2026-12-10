@@ -100,5 +100,6 @@ For screenings, reviews, interviews and other queries, contact [Subhashish Panig
 ## Screenings
 
 - September 2023: 4th Indian Documentary Film Festival, Bhubaneswar (India)
+- August 2023: [Wikimania 2023](https://wikimania.wikimedia.org/wiki/2023:Entertainment/The_Volunteer_Archivists), Singapore
 - June 2023: dWeb Camp 2023, Navarro (US)
 - May 2023: Bakul Foundation, Bhubaneswar (India)

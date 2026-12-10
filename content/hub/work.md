@@ -38,6 +38,10 @@ The [Registry of Type Design](https://rtd.theofdn.org/) records typefaces and th
 
 Artists and artisans from marginalised caste groups in India are rarely documented in the authoritative sources that Wikipedia accepts as citations. Working with the Getty Research Institute, we have deposited nearly 1,900 records of Indian artists and artisans to the Union List of Artist Names (ULAN) and added their ULAN IDs to Wikidata. The first 700 came from an Odisha Lalit Kala Akademi list. [Read more about the project](/activities/getty-ulan/).
 
+## Re-archiving Odia texts
+
+During 2024, finding and searching content of Odia books on the Odia Bibhaba and Odia Virtual Academy portal was difficult due to scanned images and locked ePUBs. Working with Servants of Knowledge, we re-archived 14,292 of these texts on the Internet Archive, where in-platform OCR makes their full text searchable. It also created about 3,500 Wikidata entries. [Read more about the project](/activities/odia-bibhaba-ia/).
+
 ## Type design
 
 [Chapakala 19](/type/) revives the Odia letterpress type of an 1875 *Oriya New Testament*. Subhashish Panigrahi designed it between 2024 and 2026, with advice from Nasim Ali, Yesha Goshar and Liang Hai. The font is under the SIL Open Font License. Its letterforms trained the historical Odia OCR model below.
