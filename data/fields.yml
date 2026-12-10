@@ -63,6 +63,9 @@ genre:                {label: Genre}
 production_company:   {label: Production company, role: true}
 distributor:          {label: Distributor, role: true}
 funder:               {label: Funded by}
+partner:              {label: [Partner, Partners], commas: true}
+source_data:          {label: Source data}
+presented_at:         {label: Presented at}
 keywords:             {label: Keywords}
 budget:               {label: Budget}
 subtitles:            {label: Subtitles}

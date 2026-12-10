@@ -557,8 +557,10 @@ def embed_html(e, title, section):
     p, i = e.get("provider"), str(e.get("id", ""))
     label = e.get("title") or title
     if p == "youtube":
-        return (f'<div class="embed-video embed-video--large"><a class="embed-play" href="https://www.youtube.com/watch?v={i}" '
-                f'data-embed="https://www.youtube-nocookie.com/embed/{i}?autoplay=1&amp;rel=0" data-title="{label}">'
+        at = f"&amp;t={e['start']}s" if e.get("start") else ""
+        start = f"&amp;start={e['start']}" if e.get("start") else ""
+        return (f'<div class="embed-video embed-video--large"><a class="embed-play" href="https://www.youtube.com/watch?v={i}{at}" '
+                f'data-embed="https://www.youtube-nocookie.com/embed/{i}?autoplay=1&amp;rel=0{start}" data-title="{label}">'
                 f'<img src="https://i.ytimg.com/vi/{i}/hqdefault.jpg" alt="" loading="lazy">'
                 f'<span class="embed-play__button">Play video<span class="visually-hidden">: {label}</span></span></a></div>')
     if p == "vimeo":
