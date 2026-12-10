@@ -512,7 +512,7 @@ embeds:
 
 Providers:
 
-- `youtube`: video ID
+- `youtube`: video ID. Add `start` (seconds) to begin partway through a long recording, and `label` to name the link in the infobox when a page has more than one video.
 - `vimeo`: video number
 - `archive`: Internet Archive item name
 - `soundcloud`: `tracks/<number>`

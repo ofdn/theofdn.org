@@ -114,7 +114,7 @@
       <h2 class="label">Watch and download</h2>
       <ul class="film__links" role="list">
         {% for e in page.embeds or [] %}
-        {% if e.provider == "youtube" %}<li><a href="https://www.youtube.com/watch?v={{ e.id }}">{% include "icons/youtube.svg" %}YouTube</a></li>
+        {% if e.provider == "youtube" %}<li><a href="https://www.youtube.com/watch?v={{ e.id }}{% if e.start %}&amp;t={{ e.start }}s{% endif %}">{% include "icons/youtube.svg" %}{{ e.label or "YouTube" }}</a></li>
         {% elif e.provider == "archive" %}<li><a href="https://archive.org/details/{{ e.id }}">{% include "icons/internetarchive.svg" %}Internet Archive</a></li>
         {% elif e.provider == "vimeo" %}<li><a href="https://vimeo.com/{{ e.id }}">{% include "icons/vimeo.svg" %}Vimeo</a></li>
         {% endif %}
