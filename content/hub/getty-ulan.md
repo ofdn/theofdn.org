@@ -1,5 +1,5 @@
 ---
-title: "Indian artists in Getty ULAN"
+title: "Indian visual artists in Getty ULAN"
 path: "/activities/getty-ulan/"
 tier: "live"
 section: "hub"
